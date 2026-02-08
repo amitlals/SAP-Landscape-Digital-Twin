@@ -11,6 +11,7 @@ Real-time 3D visualization of enterprise SAP landscapes with chaos engineering a
 ![Zero Backend](https://img.shields.io/badge/backend-none-green)
 
 ---
+<img width="1196" height="689" alt="Screenshot 2026-02-08 121247" src="https://github.com/user-attachments/assets/29b0d328-b5ab-4d6f-bf35-5f6aae853ae7" />
 
 ## What is this?
 
