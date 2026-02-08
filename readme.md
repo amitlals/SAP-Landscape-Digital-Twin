@@ -3,7 +3,7 @@
 
 Real-time 3D visualization of enterprise SAP landscapes with chaos engineering and time-travel debugging.
 
-**[▶ Live Demo](https://sap-landscape-digital-twin.pages.dev)**
+**[▶ Live Demo](https://sap-landscape-digital-twin.amit-lal.com/)**
 
 ![Three.js](https://img.shields.io/badge/Three.js-r128-black?logo=three.js)
 ![Cloudflare Pages](https://img.shields.io/badge/Cloudflare-Pages-F38020?logo=cloudflare)
