@@ -92,7 +92,7 @@ npx wrangler pages deploy . --project-name=sap-landscape-digital-twin
 │                                     │
 │  ┌──────────┐  ┌─────────────────┐  │
 │  │ Three.js │  │  Metrics Engine  │  │
-│  │  r128    │  │  (simulated)    │  │
+│  │  r128    │  │  (SAP APIs)    │  │
 │  └──────────┘  └─────────────────┘  │
 │  ┌──────────┐  ┌─────────────────┐  │
 │  │  Chaos   │  │  Time Travel    │  │
@@ -103,7 +103,7 @@ npx wrangler pages deploy . --project-name=sap-landscape-digital-twin
 │  │  Galaxy → Cluster → System   │   │
 │  └──────────────────────────────┘   │
 └─────────────────────────────────────┘
-         Zero backend. Zero build.
+         
 ```
 
 ## Production Roadmap
@@ -119,9 +119,12 @@ To connect to real SAP landscapes:
 ## Tech Stack
 
 - **Three.js r128** — 3D rendering
-- **Vanilla JS** — zero framework, zero build
+- **Vanilla JS** — zero framework
 - **IBM Plex Mono + Outfit** — typography
 - **Cloudflare Pages** — hosting
+- **SAP BTP access/Solman** — hosting
+- **Azure Monitoring, Log Analaytcis** — hosting
+- 
 
 ## License
 
