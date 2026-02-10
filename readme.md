@@ -130,6 +130,16 @@ To connect to real SAP landscapes:
 
 MIT
 
+## Author
+Amit Lal — Personal project (not an official Microsoft product)
+
+## Support & Responsible Use
+This tool queries only public Azure APIs (SKU availability, quota, retail pricing) against your own Azure subscriptions. It reads subscription metadata (such as subscription IDs/names, regions, quotas, and usage) and writes results locally (console output and CSV/XLSX exports); it does not transmit this data off your machine except as required to call Azure APIs.
+
+Issues & PRs: Welcome! Please do not include subscription IDs, tenant IDs, internal URLs, or any confidential information.
+Azure support: For Azure platform issues or outages, contact Azure Support — not this repository.
+Exported files: Review CSV/XLSX exports before sharing externally — they may contain subscription IDs, region information, quotas, and usage details for your environment.
+
 ---
 
 Built by [Amit Lal](https://github.com/amitlals) · Microsoft SAP on Azure
